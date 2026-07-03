@@ -23,8 +23,8 @@ const Footer: React.FC<FooterProps> = ({ content, navLabels, scrollToSection }) 
           <div className="text-xs text-gray-500 font-mono mt-4">
             {content.copyright}
           </div>
-          <div className="text-xs text-gray-600 font-mono mt-1">
-            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" className="hover:text-gray-400 transition-colors">{content.icp}</a>
+          <div className="text-sm text-gray-400 font-sans mt-1">
+            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">{content.icp}</a>
           </div>
         </div>
 
