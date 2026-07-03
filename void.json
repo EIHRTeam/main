@@ -1,0 +1,44 @@
+{
+  "$schema": "./node_modules/void/schema.json",
+  "inference": {
+    "appType": "spa"
+  },
+  "sourceDir": "src",
+  "worker": {
+    "compatibility_date": "2026-05-30"
+  },
+  "head": {
+    "title": "EIHRTeam // 终末地工业人事部",
+    "htmlAttrs": {
+      "lang": "zh"
+    },
+    "meta": [
+      { "charset": "UTF-8" },
+      { "name": "viewport", "content": "width=device-width, initial-scale=1.0" },
+      { "name": "color-scheme", "content": "light dark" },
+      { "name": "description", "content": "Endfield Industry Human Resource Team // 终末地工业人事部 - 欢迎加入终末地" },
+      { "property": "og:title", "content": "EIHRTeam // 终末地工业人事部" },
+      { "property": "og:description", "content": "Endfield Industry Human Resource Team // 终末地工业人事部 - 致力于为塔卫二提供最专业的人力资源管理与战略咨询服务。" },
+      { "property": "og:type", "content": "website" },
+      { "property": "og:site_name", "content": "EIHRTeam" }
+    ],
+    "link": [
+      { "rel": "preconnect", "href": "https://fonts.googleapis.com" },
+      { "rel": "preconnect", "href": "https://fonts.gstatic.com", "crossorigin": "anonymous" },
+      { "rel": "stylesheet", "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" }
+    ]
+  },
+  "routing": {
+    "headers": {
+      "/assets/*": ["Cache-Control: public, max-age=31536000, immutable"],
+      "/*": [
+        "X-Frame-Options: DENY",
+        "X-Content-Type-Options: nosniff",
+        "Referrer-Policy: strict-origin-when-cross-origin"
+      ]
+    },
+    "fallbacks": {
+      "/*": "/index.html"
+    }
+  }
+}

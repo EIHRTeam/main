@@ -1,41 +1,47 @@
 {
+  "extends": "./.void/tsconfig.json",
   "compilerOptions": {
-    // 严格类型检查
     "strict": true,
     "noUncheckedIndexedAccess": true,
     "noImplicitOverride": true,
-
-    // 编译目标
     "target": "ES2022",
     "module": "ESNext",
-    "lib": ["ES2022", "DOM", "DOM.Iterable"],
-
-    // 模块解析
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
     "moduleResolution": "bundler",
     "moduleDetection": "force",
     "isolatedModules": true,
     "allowImportingTsExtensions": true,
     "resolveJsonModule": true,
-
-    // 路径别名
     "baseUrl": ".",
     "paths": {
-      "@/*": ["./*"]
+      "@/*": [
+        "./*"
+      ]
     },
-
-    // JSX 配置
     "jsx": "react-jsx",
-
-    // 其他选项
     "allowJs": true,
     "skipLibCheck": true,
     "noEmit": true,
-    "types": ["node"],
-
-    // 装饰器（如果需要）
+    "types": [
+      "node",
+      "void/env"
+    ],
     "experimentalDecorators": true,
     "useDefineForClassFields": false
   },
-  "include": ["**/*.ts", "**/*.tsx", "vite.config.ts"],
-  "exclude": ["node_modules", "dist", "server", "worker"]
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "vite.config.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "server",
+    "worker"
+  ]
 }

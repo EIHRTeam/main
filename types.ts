@@ -104,5 +104,6 @@ export interface ContentData {
       url: string;
     }[];
     copyright: string;
+    icp: string;
   }
 }

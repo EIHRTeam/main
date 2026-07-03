@@ -92,5 +92,6 @@ export const en: ContentData = {
       { label: "Skland Wiki", url: "https://wiki.skland.com/endfield" },
     ],
     copyright: `© ${new Date().getFullYear()} Endfield Industries Human Resource Team. All Rights Reserved.`,
+    icp: "鄂ICP备2026034141号",
   }
 };

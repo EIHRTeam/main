@@ -1,6 +1,7 @@
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { defineConfig } from 'vite';
+import { voidPlugin } from 'void';
 import react from '@vitejs/plugin-react';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -26,6 +27,7 @@ export default defineConfig(({ mode }) => ({
   },
 
   plugins: [
+    voidPlugin(),
     react({
       // 使用 SWC 加速开发（比 Babel 快 20x）
       // 注意：确保项目中没有依赖 Babel 插件

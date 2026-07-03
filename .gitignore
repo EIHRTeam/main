@@ -58,3 +58,5 @@ worker/src/posts.ts
 
 # Netlify
 .netlify
+.void
+.wrangler

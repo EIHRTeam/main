@@ -10,7 +10,7 @@ export async function fetchPosts(lang: string = 'zh'): Promise<ApiPost[]> {
   if (!response.ok) {
     throw new Error('Failed to fetch posts');
   }
-  const data = await response.json();
+  const data = await response.json() as { posts: ApiPost[] };
   return data.posts;
 }
 
