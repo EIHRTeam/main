@@ -28,7 +28,7 @@ const Footer: React.FC<FooterProps> = ({ content, navLabels, scrollToSection }) 
             <div>
               <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">{content.icp}</a>
             </div>
-            <div className="flex items-center gap-1 mt-0.5">
+            <div className="flex items-center gap-1 mt-1">
               <img src={gonganLogo} alt="" className="inline-block flex-shrink-0" style={{ height: '1em' }} />
               <a href="https://beian.mps.gov.cn/#/query/webSearch?code=42011102006370" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">{content.gongan}</a>
             </div>
