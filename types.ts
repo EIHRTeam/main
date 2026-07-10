@@ -105,5 +105,6 @@ export interface ContentData {
     }[];
     copyright: string;
     icp: string;
+    gongan: string;
   }
 }

@@ -92,5 +92,6 @@ export const zh: ContentData = {
     ],
     copyright: `© ${new Date().getFullYear()} Endfield Industries Human Resource Team. All Rights Reserved.`,
     icp: "鄂ICP备2026034141号-1",
+    gongan: "鄂公网安备42011102006370号",
   }
 };
