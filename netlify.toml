@@ -3,8 +3,8 @@
 [build]
   # 构建命令
   command = "pnpm build:only"
-  # 发布目录
-  publish = "dist"
+  # 发布目录（Void 插件构建后静态站点输出在 dist/client/，dist/ 根目录无 index.html）
+  publish = "dist/client"
   # Node 版本
   [build.environment]
     NODE_VERSION = "20"
