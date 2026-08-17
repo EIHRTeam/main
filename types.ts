@@ -90,6 +90,12 @@ export interface ContentData {
       skland: string;
       github: string;
     };
+    socialLabels: {
+      bilibili: string;
+      xiaohongshu: string;
+      skland: string;
+      github: string;
+    };
   };
   footer: {
     nav: string;

@@ -30,10 +30,10 @@ const Contact: React.FC<ContactProps> = ({ content }) => {
           <GlitchElement delay={0.2}>
             <div className="grid grid-cols-2 gap-4">
               {[
-                { icon: Tv, label: "BILIBILI", color: "hover:bg-pink-400", href: content.socialLinks.bilibili },
-                { icon: BookHeart, label: "小红书", color: "hover:bg-red-500", href: content.socialLinks.xiaohongshu },
-                { icon: SklandIcon, label: "森空岛", color: "hover:bg-cyan-500", href: content.socialLinks.skland },
-                { icon: Github, label: "GITHUB", color: "hover:bg-gray-800", href: content.socialLinks.github },
+                { icon: Tv, label: content.socialLabels.bilibili, color: "hover:bg-pink-400", href: content.socialLinks.bilibili },
+                { icon: BookHeart, label: content.socialLabels.xiaohongshu, color: "hover:bg-red-500", href: content.socialLinks.xiaohongshu },
+                { icon: SklandIcon, label: content.socialLabels.skland, color: "hover:bg-cyan-500", href: content.socialLinks.skland },
+                { icon: Github, label: content.socialLabels.github, color: "hover:bg-gray-800", href: content.socialLinks.github },
               ].map((social) => (
                 <a 
                   key={social.label} 

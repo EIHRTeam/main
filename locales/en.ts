@@ -70,11 +70,17 @@ export const en: ContentData = {
     description: "Whether you want to share your thoughts or just say hi, we are always welcome.",
     socials: "Social Media",
     email: "staff@eihrteam.org",
-    socialLinks: {  
-      bilibili: "https://space.bilibili.com/571500824",
+    socialLinks: {
+      bilibili: "https://space.bilibili.com/3546749463431245",
       xiaohongshu: "",
-      skland: "https://www.skland.com/profile?id=7932577420418",
+      skland: "https://www.skland.com/profile?id=5845145379946",
       github: "https://github.com/EIHRTeam"
+    },
+    socialLabels: {
+      bilibili: "BILIBILI",
+      xiaohongshu: "XIAOHONGSHU",
+      skland: "SKPORT",
+      github: "GITHUB"
     }
   },
   footer: {
@@ -82,8 +88,8 @@ export const en: ContentData = {
     quickLinks: "QUICK LINKS",
     quickLinksItems: [
       { label: "Achievement Database", url: "https://medal.eihrteam.org" },
-      { label: "INTEGRATED ICON SYSTEM", url: "https://iis.eihrteam.org" },
-      { label: "ASR Platform", url: "https://asr.eihrteam.org" },
+      { label: "The Preservator Project", url: "https://preservator.endfield.org.cn" },
+      { label: "GitHub", url: "https://github.com/EIHRTeam" },
     ],
     friendLinks: "FRIENDLY LINKS",
     friendLinksItems: [
