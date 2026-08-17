@@ -71,7 +71,7 @@ export const zh: ContentData = {
     email: "staff@eihrteam.org",
     socialLinks: {
       bilibili: "https://space.bilibili.com/3546749463431245",
-      xiaohongshu: "",
+      xiaohongshu: "https://www.xiaohongshu.com/user/profile/69f5d2f00000000002000c01",
       skland: "https://www.skland.com/profile?id=5845145379946",
       github: "https://github.com/EIHRTeam"
     },
